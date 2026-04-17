@@ -1,0 +1,188 @@
+%-------------------------
+% Resume in Latex
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{multicol}
+\usepackage[english]{babel}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=blue,
+}
+ 
+\urlstyle{same}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\setlength{\multicolsep}{-1pt plus -1pt minus 1pt}
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item\small{
+    \textbf{#1}{#2 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeProjectItem}[2]{
+  \item\small{
+    \textbf{#1: }{#2 \vspace{-1.5pt}}
+  }
+}
+
+\newcommand{\resumeSkillItem}[2]{
+  \item\small{
+    \textbf{#1: }{#2 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeExperience}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      {\textit{\small #3}} & {\textit{\small{ #4}}}
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  \textbf{\href{https://www.linkedin.com/in/semal-patel/}{\Large\color{black} Semal Patel}} & Email : \href{mailto:skpatel@alumni.scu.edu}{\color{black}skpatel@alumni.scu.edu}\\
+  \href{https://github.com/semalpatel}{\color{black}https://github.com/semalpatel} & Mobile : +1-408-416-6789 \\
+\end{tabular*}
+
+%-----------EXPERIENCE-----------------
+\section{Experience}
+  \resumeSubHeadingListStart
+  \resumeExperience
+      {Salesforce - \textit{Senior Software Engineer}}
+      {November 2021 - Present}{[Jetpack Compose, MVVM/MVI, Hybrid Mobile Apps, Lightning Components]}{San Francisco CA}
+      \resumeItemListStart
+        \resumeItem{}
+        {Spearhead the development of a new Search SDK using Kotlin and Jetpack Compose, incorporating AI-powered summarization to fundamentally redefine the user search experience within the Salesforce mobile app.}
+        \resumeItem{}
+        {Engineer and integrate a secure biometrics authentication system for Mobile Publisher apps, featuring remote configuration via feature flags and complex client-side cookie management to enhance security for end users.}
+        \resumeItem{}
+        {Architect and introduce a conditional compilation system for a multi-module android application, empowering customers to generate custom binaries, which significantly reduced app sizes and accelerated delivery times.}
+        \resumeItem{}
+        {Serve as a key technical expert for resolving critical, customer-facing production bugs for the highly visible Mobile Publisher product, ensuring stability and maintaining trust for a large enterprise user base.}
+        \resumeItem{}
+        {Develop a hybrid web component that triggers the native in-app review flow, increasing customer app reviews by 10\% and implement a native force-update feature that reduced legacy bugs from older app versions by 20\%.}
+      \resumeItemListEnd
+  \resumeExperience
+      {Yahoo - \textit{Software Engineer}}
+      {April 2020 - November 2021}{[Android, ExoPlayer, High Res Video, Ads, HLS/DASH/DRM/VAST/VPAID]}{Sunnyvale CA}
+      \resumeItemListStart
+        \resumeItem{}
+        {Implement a new ad system for the VideoSDK that improved video ads revenue by 30\%.}
+        \resumeItem{}
+        {Develop video synchronization solution for the Yahoo! WatchTogether pilot that allows users to see a live sports via video conferencing. The synchronization ensures that each user sees the exact same video frame.}
+        \resumeItem{}
+        {Design and implement a new audio only player that allows audio only content along with UI, notification as well as smooth background playback, increasing new Yahoo! users retention by 5\%.}
+      \resumeItemListEnd
+      
+    \resumeExperience
+      {Yahoo - \textit{Software Engineer Intern}}
+      {June 2019 - Sep 2019}{[Android, ExoPlayer, HLS/DASH/DRM]}{Sunnyvale CA}
+      \resumeItemListStart
+        \resumeItem{}
+          {Design and implement a type of Stats for Nerds custom view on top of ExoPlayer for better debugging and testing which shows all the relevant information and real-time graphs for the current playing content.}
+        \resumeItem{}
+          {Help solve a production bug that impacted NFL live views for around 10\% Android users.}
+        \resumeItem{}{Contribute to sprint planning and execution, keep JIRA tickets updated with development progress.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+  
+  %--------PROGRAMMING SKILLS------------
+\section{Programming Skills}
+ \resumeSubHeadingListStart
+    \resumeSkillItem{Languages}
+     {Kotlin, Java, Python, JavaScript, Ruby, Rust.}
+     \resumeSkillItem{Android}{Android SDK, Jetpack (Compose, ViewModel, LiveData, Room), Kotlin Coroutines \& Flows, Gradle.}
+     \resumeSkillItem{Cross-Platform \& Mobile Architecture}{Declarative UI (Jetpack Compose), MVVM/MVI, State Management, Dependency Injection, React Native, REST APIs, Hybrid App Development (Native/Web interoperability.)}
+     \resumeSkillItem{Tools \& Methodologies}{Git, Docker, CI/CD (Jenkins), Agile, Feature Flagging, A/B Testing.}
+ \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Santa Clara University}{Santa Clara, CA.}
+      {Master of Science in Computer Science;  GPA: 3.60}{Sep. 2018 -- March 2020.}
+    \resumeSubheading
+      {Gujarat Technological University}{Gujarat, India.}
+      {Bachelor of Engineering in Computer Engineering;  GPA: 3.56}{Sep. 2014 -- June. 2018.}
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------------
+\section{Projects}
+  \resumeSubHeadingListStart
+    \resumeProjectItem{Vagabond [\href{https://github.com/semalPatel/vagabond}{Link}]}
+      {A campground availability android application to push notify whenever a campsite is available for a user specified campground using latest development practices. (Kotlin, MVVM, RxJava2, Dagger 2, Retrofit)}
+    \resumeProjectItem{SnapNotes [\href{https://github.com/semalPatel/SnapNotes}{Link}]}
+      {An android note taking application which is location aware so that users can keep a record of to-do’s and notes for a particular place. (Java, Firebase, Room, MVP)}
+    \resumeProjectItem{bull [\href{https://github.com/semalPatel/bull}{Link}]}{Command Line Interface application for displaying Stock information using Rust.}
+    \resumeProjectItem{Twitterty [\href{https://github.com/semalPatel/Twitterty}{Link}]}{Cross platform application for Sentiment Analysis on Twitter. (React-Native, Flask)}
+  \resumeSubHeadingListEnd
+%-------------------------------------------
+\end{document}
